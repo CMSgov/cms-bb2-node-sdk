@@ -66,9 +66,9 @@
   "dependencies": {
     "@microsoft/api-extractor": "^7.58.12",
     "@types/express": "^5.0.6",
-    "axios": "^1.16.0",
+    "axios": "^1.22.0",
     "babel-jest": "^30.4.1",
-    "cms-bluebutton-sdk": "^1.0.11",
+    "cms-bluebutton-sdk": "^1.0.13",
     "express": "^5.2.1",
     "moment": "^2.31.0",
     "typedoc": "^0.28.20"
